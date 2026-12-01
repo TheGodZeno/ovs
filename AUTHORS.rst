@@ -31,7 +31,7 @@ vSwitch source code or webpage version control repository.
 ================================== ===============================================
 Name                               Email
 ================================== ===============================================
-Aaron Conole                       aconole@redhat.com
+Aaron Conole                       aconole@ovn.org
 Aaron Rosen                        arosen@clemson.edu
 Abhiram R N                        abhiramrn@gmail.com
 Adrian Guzowski                    adrian.guzowski@exatel.pl
@@ -160,7 +160,7 @@ Dustin Lundquist                   dustin@null-ptr.net
 Ed Maste                           emaste@freebsd.org
 Ed Swierk                          eswierk@skyportsystems.com
 Edouard Bourguignon                madko@linuxed.net
-Eelco Chaudron                     echaudro@redhat.com
+Eelco Chaudron                     echaudron@ovn.org
 Eiichi Tsukata                     eiichi.tsukata@nutanix.com
 Eli Britstein                      elibr@nvidia.com
 Eli Oliver                         eoliver@redhat.com
@@ -496,13 +496,13 @@ Todd Deshane                       deshantm@gmail.com
 Tom Everman                        teverman@google.com
 Tomasz Konieczny                   tomaszx.konieczny@intel.com
 Toms Atteka                        cpp.code.lv@gmail.com
+Tonghao Zhang                      xiangxia.m.yue@gmail.com
 Tony van der Peet                  tony.vanderpeet@alliedtelesis.co.nz
 Torgny Lindberg                    torgny.lindberg@ericsson.com
+Tristan Madani                     tristan@talencesecurity.com
 Tsvi Slonim                        tsvi@toroki.com
 Tuan Nguyen                        tuan.nguyen@veriksystems.com
 Tyler Coumbes                      coumbes@gmail.com
-Tony van der Peet                  tony.vanderpeet@alliedtelesis.co.nz
-Tonghao Zhang                      xiangxia.m.yue@gmail.com
 Usman Ansari                       ua1422@gmail.com
 Valient Gough                      vgough@pobox.com
 Vasu Dasari                        vdasari@gmail.com
